@@ -1,0 +1,386 @@
+[
+  {
+    "line": 2,
+    "elements": [
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 1702930600,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.openBrowser()"
+            }
+          },
+          {
+            "result": {
+              "duration": 6104754400,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.website()"
+            }
+          },
+          {
+            "result": {
+              "duration": 2856067600,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.signin()"
+            }
+          }
+        ],
+        "line": 5,
+        "name": "Validate the login by using valid the credentials",
+        "description": "",
+        "id": "to-validate-the-login-functionality;validate-the-login-by-using-valid-the-credentials",
+        "after": [
+          {
+            "result": {
+              "duration": 205100,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.failedTCScreenshot(Scenario)"
+            }
+          },
+          {
+            "result": {
+              "duration": 148375600,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.closeBrowser()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 774220300,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "user have to enter the valid username and valid password",
+            "match": {
+              "location": "StepDefinition.userHaveToEnterTheValidUsernameAndValidPassword()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 190400,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "User have to click the signin button",
+            "match": {
+              "location": "StepDefinition.userHaveToClickTheSigninButton()"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@login"
+          },
+          {
+            "name": "@valid"
+          }
+        ]
+      },
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 853308700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.openBrowser()"
+            }
+          },
+          {
+            "result": {
+              "duration": 4793230000,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.website()"
+            }
+          },
+          {
+            "result": {
+              "duration": 2618287100,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.signin()"
+            }
+          }
+        ],
+        "line": 10,
+        "name": "Validate the login by using valid username and invalid password credentials",
+        "description": "",
+        "id": "to-validate-the-login-functionality;validate-the-login-by-using-valid-username-and-invalid-password-credentials",
+        "after": [
+          {
+            "result": {
+              "duration": 19700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.failedTCScreenshot(Scenario)"
+            }
+          },
+          {
+            "result": {
+              "duration": 115875400,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.closeBrowser()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 202778800,
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "user have to enter the valid username and invalid password",
+            "match": {
+              "location": "StepDefinition.userHaveToEnterTheValidUsernameAndInvalidPassword()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 42200,
+              "status": "passed"
+            },
+            "line": 12,
+            "name": "User have to click the signin button",
+            "match": {
+              "location": "StepDefinition.userHaveToClickTheSigninButton()"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@login"
+          },
+          {
+            "name": "@invalid"
+          }
+        ]
+      },
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 1077790500,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.openBrowser()"
+            }
+          },
+          {
+            "result": {
+              "duration": 5414580200,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.website()"
+            }
+          },
+          {
+            "result": {
+              "duration": 2511309900,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.signin()"
+            }
+          }
+        ],
+        "line": 15,
+        "name": "Validate the login by using invalid username and invalid password credentials",
+        "description": "",
+        "id": "to-validate-the-login-functionality;validate-the-login-by-using-invalid-username-and-invalid-password-credentials",
+        "after": [
+          {
+            "result": {
+              "duration": 45700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.failedTCScreenshot(Scenario)"
+            }
+          },
+          {
+            "result": {
+              "duration": 125111700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.closeBrowser()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 225200700,
+              "status": "passed"
+            },
+            "line": 16,
+            "name": "user have to enter the invalid username and valid password",
+            "match": {
+              "location": "StepDefinition.userHaveToEnterTheInvalidUsernameAndValidPassword()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 57000,
+              "status": "passed"
+            },
+            "line": 17,
+            "name": "User have to click the signin button",
+            "match": {
+              "location": "StepDefinition.userHaveToClickTheSigninButton()"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@login"
+          },
+          {
+            "name": "@invalid"
+          }
+        ]
+      },
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 857976600,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.openBrowser()"
+            }
+          },
+          {
+            "result": {
+              "duration": 22845572800,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.website()"
+            }
+          },
+          {
+            "result": {
+              "duration": 2975652400,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.signin()"
+            }
+          }
+        ],
+        "line": 20,
+        "name": "Validate the login by using both valid username and password credentials",
+        "description": "",
+        "id": "to-validate-the-login-functionality;validate-the-login-by-using-both-valid-username-and-password-credentials",
+        "after": [
+          {
+            "result": {
+              "duration": 27500,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.failedTCScreenshot(Scenario)"
+            }
+          },
+          {
+            "result": {
+              "duration": 137323600,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.closeBrowser()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 198148300,
+              "status": "passed"
+            },
+            "line": 21,
+            "name": "user have to enter the both username and password invalid",
+            "match": {
+              "location": "StepDefinition.userHaveToEnterTheBothUsernameAndPasswordInvalid()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 52300,
+              "status": "passed"
+            },
+            "line": 22,
+            "name": "User have to click the signin button",
+            "match": {
+              "location": "StepDefinition.userHaveToClickTheSigninButton()"
+            },
+            "keyword": "And "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@login"
+          },
+          {
+            "name": "@invalid"
+          }
+        ]
+      }
+    ],
+    "name": "To validate the login functionality",
+    "description": "",
+    "id": "to-validate-the-login-functionality",
+    "keyword": "Feature",
+    "uri": "S:/Esk_Workspace/MavenFeb/src/test/resources/Feature/LoginFunctionality.feature",
+    "tags": [
+      {
+        "name": "@login",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  }
+]

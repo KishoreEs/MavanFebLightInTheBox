@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite failures="0" name="cucumber.runtime.formatter.JUnitFormatter" skipped="0" tests="4" time="56.542017">
+    <testcase classname="To validate the login functionality" name="Validate the login by using valid the credentials" time="11.588804">
+        <system-out><![CDATA[When user have to enter the valid username and valid password...............passed
+And User have to click the signin button....................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="To validate the login functionality" name="Validate the login by using valid username and invalid password credentials" time="8.583784">
+        <system-out><![CDATA[When user have to enter the valid username and invalid password.............passed
+And User have to click the signin button....................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="To validate the login functionality" name="Validate the login by using invalid username and invalid password credentials" time="9.354428">
+        <system-out><![CDATA[When user have to enter the invalid username and valid password.............passed
+And User have to click the signin button....................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="To validate the login functionality" name="Validate the login by using both valid username and password credentials" time="27.015001">
+        <system-out><![CDATA[When user have to enter the both username and password invalid..............passed
+And User have to click the signin button....................................passed
+]]></system-out>
+    </testcase>
+</testsuite>
